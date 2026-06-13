@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarifs — AutoMagic 33 · Esthétique Automobile Gironde</title>
+  <meta name="description" content="Tarifs AutoMagic 33 : nettoyage intérieur dès 60€, extérieur dès 50€, rénovation phares 55€/paire, ciel de toit à partir de 170€. Vitres teintées, déflocage adhésifs sur devis. Bordeaux & Gironde." />
+  <link rel="canonical" href="https://automagic33.com/tarifs.html" />
+  <link rel="icon" type="image/png" href="favicon.png" sizes="192x192">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,800;1,800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .tarifs-category-sep {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1.4rem;
+      margin-top: 0.2rem;
+    }
+    .tarifs-cat-icon { font-size: 1.1rem; }
+    .tarifs-cat-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+    .tarifs-cat-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, rgba(255,214,0,0.35), transparent);
+    }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo"><img src="logo.png" alt="AutoMagic 33" class="nav-logo-img"><span class="nav-logo-sep"></span>AutoMagic</a>
+    <ul class="nav-links">
+    <li><a href="qui-sommes-nous.html">À propos</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li class="nav-dropdown-parent">
+      <a href="tarifs.html" class="nav-dropdown-trigger nav-active">Tarifs <svg class="drop-arrow" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+      <div class="nav-dropdown">
+        <a href="tarifs.html#nettoyage"><span class="drop-bullet"></span>Nettoyage & Detailing</a>
+        <a href="tarifs.html#renovation"><span class="drop-bullet"></span>Rénovation de phares</a>
+        <a href="tarifs.html#vitres"><span class="drop-bullet"></span>Vitres teintées</a>
+        <a href="tarifs.html#deflocage"><span class="drop-bullet"></span>Déflocage & désiglage</a>
+        <a href="tarifs.html#cieldetoit"><span class="drop-bullet"></span>Ciel de toit</a>
+      </div>
+    </li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="rendez-vous.html" class="nav-cta">Rendez-vous</a></li>
+ </ul>
+ <button class="burger" id="burger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="qui-sommes-nous.html">À propos</a>
+  <a href="galerie.html">Galerie</a>
+  <a href="tarifs.html" class="nav-active">Tarifs</a>
+  <a href="faq.html">FAQ</a>
+  <a href="contact.html">Contact</a>
+  <a href="rendez-vous.html">Rendez-vous</a>
+</div>
+
+<main class="tarifs-page">
+  <div class="section-inner-page">
+    <div class="tarifs-inner">
+      <p class="section-label reveal">Formules & tarifs</p>
+      <h1 class="section-title reveal">Nos tarifs</h1>
+
+      <div class="tarifs-tabs reveal">
+        <button class="tab-btn active" onclick="showTab('nettoyage', this)">Nettoyage & Detailing</button>
+        <button class="tab-btn" onclick="showTab('renovation', this)">Rénovation phares</button>
+        <button class="tab-btn" onclick="showTab('vitres', this)">Vitres teintées</button>
+        <button class="tab-btn" onclick="showTab('deflocage', this)">Déflocage & désiglage</button>
+        <button class="tab-btn" onclick="showTab('cieldetoit', this)">Ciel de toit</button>
+      </div>
+
+      <div class="tab-content active" id="tab-nettoyage">
+        <div class="tarifs-category-sep">
+          <span class="tarifs-cat-label">Intérieur</span>
+          <span class="tarifs-cat-line"></span>
+        </div>
+        <div class="formule-grid">
+          <div class="formule-card">
+            <div class="formule-name">Confort</div>
+            <div class="formule-price">60€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 2h – 2h30</div>
+            <ul class="formule-items">
+              <li>Dépoussiérage et aspiration de l'habitacle</li>
+              <li>Nettoyage et rénovation des plastiques</li>
+            </ul>
+          </div>
+          <div class="formule-card featured">
+            <div class="formule-badge">Recommandé</div>
+            <div class="formule-name">Prestige</div>
+            <div class="formule-price">70€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 3h – 3h30</div>
+            <ul class="formule-items">
+              <li>Formule Confort incluse</li>
+              <li>Shampouinage sièges et/ou entretien cuir</li>
+              <li>Désodorisation de l'habitacle</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tarifs-category-sep" style="margin-top:2.5rem;">
+          <span class="tarifs-cat-label">Extérieur</span>
+          <span class="tarifs-cat-line"></span>
+        </div>
+        <div class="formule-grid">
+          <div class="formule-card">
+            <div class="formule-name">Extérieure</div>
+            <div class="formule-price">50€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 1h – 1h30</div>
+            <ul class="formule-items">
+              <li>Nettoyage des jantes</li>
+              <li>Prélavage & lavage manuel carrosserie</li>
+              <li>Séchage</li>
+              <li>Rénovation pneumatiques et plastiques ext.</li>
+            </ul>
+          </div>
+          <div class="formule-card featured">
+            <div class="formule-badge">Recommandé</div>
+            <div class="formule-name">Déperlante</div>
+            <div class="formule-price">60€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 1h15 – 1h45</div>
+            <ul class="formule-items">
+              <li>Formule Extérieure incluse</li>
+              <li>Cire déperlante carrosserie complète</li>
+              <li>Effet gloss & protection intempéries</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tarifs-category-sep" style="margin-top:2.5rem;">
+          <span class="tarifs-cat-label">Formules complètes</span>
+          <span class="tarifs-cat-line"></span>
+        </div>
+        <div class="formule-grid">
+          <div class="formule-card">
+            <div class="formule-name">Complète</div>
+            <div class="formule-price">100€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 3h – 3h30</div>
+            <ul class="formule-items">
+              <li>Formule Confort (intérieur)</li>
+              <li>Formule Extérieure</li>
+            </ul>
+          </div>
+          <div class="formule-card">
+            <div class="formule-name">Intermédiaire</div>
+            <div class="formule-price">110€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 3h30 – 4h30</div>
+            <ul class="formule-items">
+              <li>Confort + Déperlante</li>
+              <li>OU Prestige + Extérieure</li>
+            </ul>
+          </div>
+          <div class="formule-card featured">
+            <div class="formule-badge">Premium</div>
+            <div class="formule-name">Concession</div>
+            <div class="formule-price">120€<span>/prestation</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 4h – 5h</div>
+            <ul class="formule-items">
+              <li>Formule Prestige (intérieur)</li>
+              <li>Formule Déperlante (extérieur)</li>
+              <li>Le traitement le plus complet</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tarifs-category-sep" style="margin-top:2.5rem;">
+          <span class="tarifs-cat-label">Options</span>
+          <span class="tarifs-cat-line"></span>
+        </div>
+        <p style="color:var(--muted); font-size:0.85rem; margin-bottom:1.5rem; font-weight:300;">Options disponibles en complément de toute formule.</p>
+        <div class="options-list">
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Décontamination chimique</div>
+              <div class="option-desc">Décontamination ferreuse de l'entièreté de la carrosserie. Meilleure durabilité de la cire.</div>
+            </div>
+            <div class="option-price">20€</div>
+          </div>
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Poils d'animaux</div>
+              <div class="option-desc">Pour les véhicules avec une forte présence de poils. Nettoyage en profondeur de l'habitacle.</div>
+            </div>
+            <div class="option-price">20€<br><span style="font-size:0.75rem;color:var(--muted);font-family:'DM Sans'">à partir de</span></div>
+          </div>
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Baie moteur</div>
+              <div class="option-desc">Nettoyage manuel complet du compartiment moteur, sans eau sous pression.</div>
+            </div>
+            <div class="option-price">40€</div>
+          </div>
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Longue distance</div>
+              <div class="option-desc">Pour les prestations situées à plus de 20 km de notre secteur.</div>
+            </div>
+            <div class="option-price">5€<br><span style="font-size:0.75rem;color:var(--muted);font-family:'DM Sans'">/ 20 km sup.</span></div>
+          </div>
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Grands gabarits</div>
+              <div class="option-desc">Pour les véhicules de +5 places et les utilitaires.</div>
+            </div>
+            <div class="option-price">20€<br><span style="font-size:0.75rem;color:var(--muted);font-family:'DM Sans'">à partir de</span></div>
+          </div>
+          <div class="option-card">
+            <div class="option-info">
+              <div class="option-name">Situation imprévue</div>
+              <div class="option-desc">Vomi, moisissure importante ou toute situation extrême. Sur devis.</div>
+            </div>
+            <div class="option-price">20€<br><span style="font-size:0.75rem;color:var(--muted);font-family:'DM Sans'">à partir de</span></div>
+          </div>
+        </div>
+
+        <div class="tarifs-category-sep" style="margin-top:2.5rem;">
+          <span class="tarifs-cat-label">Detailing</span>
+          <span class="tarifs-cat-line"></span>
+        </div>
+        <div class="detailing-grid">
+          <div class="detailing-card">
+            <div class="detailing-card-badge">Sur devis</div>
+            <div class="detailing-card-name">Detailing sur-mesure</div>
+            <div class="detailing-card-desc">Pour les prestations plus spécifiques , un devis personnalisé gratuit sera établi.</div>
+            <ul class="formule-items">
+              <li>Sortie de grange</li>
+              <li>Véhicule de collection</li>
+              <li>Polissage (partiel ou complet)</li>
+              <li>Rénovations de matières diverses (plastiques, joints, vitres...)</li>
+              <li>Démontage (habitacle, roues, autre...)</li>
+            </ul>
+            <div class="detailing-price-note">Tarif sur-mesure — devis gratuit</div>
+          </div>
+        </div>
+
+        <div class="tab-cta">
+          <a href="rendez-vous.html" class="btn-primary">Prendre rendez-vous →</a>
+          <span class="tab-cta-text">Intervention à domicile · Devis gratuit</span>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-renovation">
+        <div class="detailing-intro">
+          <strong>Sécurité & contrôle technique.</strong> Des optiques oxydées réduisent la visibilité nocturne jusqu'à 80 % et peuvent faire provoquer un refus de contrôle technique et une contre visite.. La rénovation redonne une transparence quasi-neuve.
+        </div>
+        <div class="formule-card">
+            <div class="formule-name">Rénovation des optiques</div>
+            <div class="formule-price">55€<span>/paire</span></div>
+            <div class="formule-duration">⏱ Durée moyenne : 1h - 1h30</div>
+            <ul class="formule-items">
+              <li>Polissage mécanique multi-étapes</li>
+              <li>Élimination de l'oxydation, du jaunissement et des micro-rayures</li>
+              <li>Traitement protecteur anti-UV</li>
+            </ul>
+        </div>
+
+        <div class="tab-cta">
+          <a href="rendez-vous.html" class="btn-primary">Prendre rendez-vous →</a>
+          <span class="tab-cta-text">55 € / paire · Résultat quasi-neuf garanti</span>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-vitres">
+        <div class="detailing-intro">
+          <strong>Film homologué & pose soignée.</strong> Films conformes à la réglementation française. Intimité, confort thermique, protection UV. Tarif selon le véhicule et la surface à poser.
+        </div>
+        <div class="detailing-grid">
+          <div class="detailing-card">
+            <div class="detailing-card-badge">Sur devis</div>
+            <div class="detailing-card-name">Pose de film teinté</div>
+            <div class="detailing-card-desc">Teinture professionnelle pour vitres arrière, lunette et/ou latérales arrière. Différents niveaux de transparence disponibles.</div>
+            <ul class="formule-items">
+              <li>Films 5 %, 20 %, 35 %, 50 %, 70%, 85% selon usage</li>
+              <li>Protection UV jusqu'à 99 %</li>
+              <li>Réduction de chaleur habitacle</li>
+              <li>Pose sans bulle, finition nette</li>
+            </ul>
+            <div class="detailing-price-note">Tarif sur-mesure — devis gratuit</div>
+          </div>
+        </div>
+
+        <div class="tab-cta">
+          <a href="rendez-vous.html" class="btn-primary">Demander un devis →</a>
+          <span class="tab-cta-text">Tarif sur-mesure · Films homologués</span>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-deflocage">
+        <div class="detailing-intro">
+          <strong>Retrait sans abîmer la carrosserie.</strong> Technique thermique ou chimique selon le support. Bandes de chantier, logos entreprise, stickers, lettrage, décoration de véhicule… Tout type d'adhésif, y compris le désiglage complet de carrosserie.
+        </div>
+        <div class="detailing-grid">
+          <div class="detailing-card">
+            <div class="detailing-card-badge">Sur devis</div>
+            <div class="detailing-card-name">Déflocage & désiglage</div>
+            <div class="detailing-card-desc">Retrait propre de tout type d'adhésif sur carrosserie, vitres ou pare-chocs, suivi d'un traitement de la colle résiduelle.</div>
+            <ul class="formule-items">
+              <li>Bandes de chantier & marquages pro</li>
+              <li>Logos & identité visuelle entreprise</li>
+              <li>Stickers, autocollants, décoration</li>
+              <li>Désiglage complet de carrosserie</li>
+              <li>Changement de couleur des logos (noir, origine, autre...)</li>
+              <li>Traitement résidus de colle </li>
+              <li>Polissage de la surface (pas de différences de teinte)</li>
+            </ul>
+            <div class="detailing-price-note">Tarif sur-mesure — devis gratuit</div>
+          </div>
+        </div>
+
+        <div class="tab-cta">
+          <a href="rendez-vous.html" class="btn-primary">Demander un devis →</a>
+          <span class="tab-cta-text">Retrait propre · Sans abîmer la carrosserie</span>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-cieldetoit">
+        <div class="detailing-intro">
+          <strong>Rénovation & personnalisation du ciel de toit.</strong> Tissu décollé, taché, affaissé ou simplement vieilli ? Redonnez un aspect soigné à l'intérieur de votre habitacle. Remplacement du garnissage d'origine ou personnalisation avec un tissu au choix (alcantara, velours, tissu étoilé…).
+        </div>
+        <div class="detailing-grid">
+          <div class="detailing-card">
+            <div class="detailing-card-badge">À partir de 170 €</div>
+            <div class="detailing-card-name">Rénovation de ciel de toit</div>
+            <div class="detailing-card-desc">Remplacement du garnissage intérieur de toit. Résultat propre et durable, adapté à chaque véhicule.</div>
+            <ul class="formule-items">
+              <li>Nettoyage complet de la surface (résidus de colle, mousse)</li>
+              <li>Collage professionnel avec colle dédiée haute résistance</li>
+              <li>Tissu au choix : origine, noir, couleur...</li>
+              <li>Finitions soignées sur les contours et poignées</li>
+              <li>Compatible tous types de véhicules</li>
+            </ul>
+            <div class="detailing-price-note">Tarif sur-mesure — devis gratuit · à partir de 170 €</div>
+          </div>
+          <div class="detailing-card">
+            <div class="detailing-card-badge">Sur devis</div>
+            <div class="detailing-card-name">Personnalisation de ciel de toit</div>
+            <div class="detailing-card-desc">Transformez l'intérieur de votre véhicule avec un tissu premium de votre choix pour un rendu unique.</div>
+            <ul class="formule-items">
+              <li>Alcantara, velours, autre...</li>
+              <li>Large choix de coloris et matières</li>
+              <li>Pose professionnelle sans défauts ni plis</li>
+              <li>Ciel étoilé (Bicoloe, logo, étoiles filantes, etc...)</li>
+              <li>Personnalisation totale selon vos envies</li>
+            </ul>
+            <div class="detailing-price-note">Tarif sur-mesure — devis gratuit</div>
+          </div>
+        </div>
+
+        <div class="tab-cta">
+          <a href="rendez-vous.html" class="btn-primary">Demander un devis →</a>
+          <span class="tab-cta-text">Sur-mesure · À partir de 170 €</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a href="index.html"><img src="logo.png" alt="AutoMagic 33" class="footer-logo-img"></a><a href="index.html" class="footer-logo">AutoMagic</a>
+      <p class="footer-tagline">Esthétique automobile à domicile en Gironde. Detailing, rénovation, personnalisation.</p>
+      <span class="footer-badge">✦ Gironde · 33</span>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Navigation</div>
+      <a href="index.html">Accueil</a>
+      <a href="qui-sommes-nous.html">À propos</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a href="rendez-vous.html">Prendre rendez-vous</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Prestations</div>
+      <a href="tarifs.html#nettoyage">Nettoyage & Detailing</a>
+      <a href="tarifs.html#renovation">Rénovation de phares</a>
+      <a href="tarifs.html#vitres">Vitres teintées</a>
+      <a href="tarifs.html#deflocage">Déflocage & désiglage</a>
+      <a href="tarifs.html#cieldetoit">Ciel de toit</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact</div>
+      <a href="tel:0764436728">07 64 43 67 28</a>
+      <a href="mailto:33automagic@gmail.com">33automagic@gmail.com</a>
+      <a href="https://www.instagram.com/automagic_33/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@automagic33" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/people/Auto-Magic/61582766131972/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://maps.app.goo.gl/5RrxEkA9PpwBNwDk7" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 AutoMagic 33 · Cestas, Gironde</span>
+    <div class="footer-bottom-links">
+      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="politique-confidentialite.html">Confidentialité</a>
+      <a href="cgv.html">CGV</a>
+      <a href="sitemap.xml">Plan du site</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    if (btn) btn.classList.add('active');
+  }
+  // Support both ?tab=xxx and #xxx
+  const validTabs = ['nettoyage','renovation','vitres','deflocage','cieldetoit'];
+  const hash = window.location.hash.replace('#','');
+  const tabParam = new URLSearchParams(window.location.search).get('tab');
+  const target = validTabs.includes(hash) ? hash : (validTabs.includes(tabParam) ? tabParam : null);
+  if (target) {
+    const btn = document.querySelector(`.tab-btn[onclick*="'${target}'"]`);
+    showTab(target, btn);
+  }
+</script>
+</body>
+</html>
